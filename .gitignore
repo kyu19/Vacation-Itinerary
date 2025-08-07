@@ -5,4 +5,7 @@
 /datatourisme-tour.csv
 /itineraire
 /run_streamlit.bat
-/run_streamlit_full.bat
+/run_streamlit_full.bat__pycache__/
+*.pyc
+*.csv
+*.bat
